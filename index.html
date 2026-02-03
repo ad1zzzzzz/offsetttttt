@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omnicom Rebuild</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="nav">
+        <div class="nav__logo">Omnicom</div>
+        <nav class="nav__links">
+          <a href="#about">About</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#investors">Investors</a>
+          <a href="#news">News</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="about">
+          <div class="hero__content">
+            <p class="hero__eyebrow">OMNICOM</p>
+            <h1>
+              The world’s leading <span class="hero__italic">marketing</span>
+              and <span class="hero__italic">sales</span> company
+            </h1>
+            <div class="hero__meta">
+              <div>
+                <p class="hero__subhead">Built for intelligent growth in the next era.</p>
+                <span class="hero__line"></span>
+              </div>
+              <p class="hero__body">
+                We help the world’s leading brands solve their most critical growth
+                challenges by giving them access to industry-leading insights,
+                breakthrough technology, and the most creative talent in the business.
+              </p>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="orange-orb"></div>
+            <svg class="orbit" viewBox="0 0 600 600">
+              <defs>
+                <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="12" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <g class="orbit__bottom" filter="url(#glow)">
+                <path
+                  d="M 120 360 A 180 180 0 0 0 480 360"
+                  fill="none"
+                  stroke="#ff6a21"
+                  stroke-width="28"
+                  stroke-linecap="round"
+                />
+              </g>
+              <g class="orbit__top">
+                <path
+                  d="M 150 240 A 150 150 0 0 1 450 240"
+                  fill="none"
+                  stroke="#ff6a21"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-dasharray="2 24"
+                />
+                <circle cx="450" cy="240" r="8" fill="#ff6a21" />
+                <circle cx="420" cy="220" r="6" fill="#ff6a21" />
+                <circle cx="180" cy="240" r="5" fill="#ff6a21" />
+              </g>
+            </svg>
+          </div>
+        </section>
+
+        <section class="capabilities" id="capabilities">
+          <div class="capabilities__left">
+            <div class="capabilities__ring">
+              <span>Media</span>
+              <span>Precision<br />Marketing</span>
+              <span>Production</span>
+              <span>Public<br />Relations</span>
+              <div class="capabilities__dots"></div>
+              <div class="capabilities__arc"></div>
+            </div>
+          </div>
+          <div class="capabilities__right">
+            <span class="pill">Connected Capabilities</span>
+            <h2>A competitive edge across every dimension</h2>
+            <p>
+              Our connected capabilities give brands a measurable advantage in the
+              modern world of marketing and sales.
+            </p>
+            <button class="cta">Connected Capabilities ↗</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
